@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 08:03",
+  "last_updated": "2026-11-30 08:05",
   "source": "m.betman.co.kr 프로토 승부식 적중결과 (winrstDetl.do) & 발매중게임 (gameSlip.do) DOM",
   "labels": {
     "handicap": "마핸/플핸 (홈 기준 '-' 핸디캡 팀이 기준점을 넘기면 마핸, '+' 핸디캡 팀이 지켜내면 플핸)",
@@ -5764,6 +5764,56 @@
       "league": "WKBL",
       "home": "BNK썸",
       "away": "삼성생명",
+      "status": "종료",
+      "home_score": 84,
+      "away_score": 72,
+      "score": "84:72",
+      "margin": 12,
+      "total_points": 156,
+      "win_lose": {
+        "match_no": 6617,
+        "home_odds": 1.57,
+        "away_odds": 1.95,
+        "winner": "HOME",
+        "favorite": "HOME",
+        "hit_odds": 1.57,
+        "hit_type": "정배"
+      },
+      "handicap": {
+        "match_no": 6619,
+        "standard": -1.5,
+        "home_odds": 1.68,
+        "away_odds": 1.8,
+        "home_cover": true,
+        "result": "마핸",
+        "hit_odds": 1.68
+      },
+      "under_over": {
+        "match_no": 6620,
+        "standard": 130.5,
+        "over_odds": 1.73,
+        "under_odds": 1.75,
+        "total": 156,
+        "result": "OVER",
+        "hit_odds": 1.73
+      },
+      "w5": {
+        "match_no": 6618,
+        "win_odds": 2.27,
+        "draw5_odds": 2.5,
+        "lose_odds": 3.1,
+        "result": "승"
+      }
+    },
+    {
+      "id": "W6848",
+      "seq": 6848,
+      "date": "2026-11-30 19:00",
+      "round": "프로토 승부식 142회차",
+      "round_ts": 260142,
+      "league": "WKBL",
+      "home": "우리은행",
+      "away": "신한은행",
       "status": "예정",
       "home_score": null,
       "away_score": null,
@@ -5771,37 +5821,37 @@
       "margin": null,
       "total_points": null,
       "win_lose": {
-        "match_no": 6617,
-        "home_odds": 1.57,
-        "away_odds": 1.95,
+        "match_no": 6848,
+        "home_odds": 1.92,
+        "away_odds": 1.59,
         "winner": null,
-        "favorite": "HOME",
+        "favorite": "AWAY",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": 6619,
-        "standard": -1.5,
-        "home_odds": 1.68,
-        "away_odds": 1.8,
+        "match_no": 6850,
+        "standard": 1.5,
+        "home_odds": 1.77,
+        "away_odds": 1.71,
         "home_cover": null,
         "result": null,
         "hit_odds": null
       },
       "under_over": {
-        "match_no": 6620,
-        "standard": 130.5,
-        "over_odds": 1.73,
-        "under_odds": 1.75,
+        "match_no": 6851,
+        "standard": 126.5,
+        "over_odds": 1.72,
+        "under_odds": 1.76,
         "total": null,
         "result": null,
         "hit_odds": null
       },
       "w5": {
-        "match_no": 6618,
-        "win_odds": 2.27,
+        "match_no": 6849,
+        "win_odds": 3.0,
         "draw5_odds": 2.5,
-        "lose_odds": 3.1,
+        "lose_odds": 2.33,
         "result": null
       }
     }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 08:05",
+  "last_updated": "2026-12-01 08:04",
   "source": "m.betman.co.kr 프로토 승부식 적중결과 (winrstDetl.do) & 발매중게임 (gameSlip.do) DOM",
   "labels": {
     "handicap": "마핸/플핸 (홈 기준 '-' 핸디캡 팀이 기준점을 넘기면 마핸, '+' 핸디캡 팀이 지켜내면 플핸)",
@@ -5814,45 +5814,45 @@
       "league": "WKBL",
       "home": "우리은행",
       "away": "신한은행",
-      "status": "예정",
-      "home_score": null,
-      "away_score": null,
-      "score": "-",
-      "margin": null,
-      "total_points": null,
+      "status": "종료",
+      "home_score": 78,
+      "away_score": 51,
+      "score": "78:51",
+      "margin": 27,
+      "total_points": 129,
       "win_lose": {
         "match_no": 6848,
-        "home_odds": 1.92,
+        "home_odds": 1.58,
         "away_odds": 1.59,
-        "winner": null,
-        "favorite": "AWAY",
-        "hit_odds": null,
-        "hit_type": null
+        "winner": "HOME",
+        "favorite": "HOME",
+        "hit_odds": 1.58,
+        "hit_type": "정배"
       },
       "handicap": {
         "match_no": 6850,
-        "standard": 1.5,
-        "home_odds": 1.77,
+        "standard": -1.5,
+        "home_odds": 1.7,
         "away_odds": 1.71,
-        "home_cover": null,
-        "result": null,
-        "hit_odds": null
+        "home_cover": true,
+        "result": "마핸",
+        "hit_odds": 1.7
       },
       "under_over": {
         "match_no": 6851,
-        "standard": 126.5,
-        "over_odds": 1.72,
+        "standard": 127.5,
+        "over_odds": 1.69,
         "under_odds": 1.76,
-        "total": null,
-        "result": null,
-        "hit_odds": null
+        "total": 129,
+        "result": "OVER",
+        "hit_odds": 1.69
       },
       "w5": {
         "match_no": 6849,
-        "win_odds": 3.0,
+        "win_odds": 2.39,
         "draw5_odds": 2.5,
         "lose_odds": 2.33,
-        "result": null
+        "result": "승"
       }
     }
   ]

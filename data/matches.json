@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 08:06",
+  "last_updated": "2026-12-08 08:05",
   "source": "m.betman.co.kr 프로토 승부식 적중결과 (winrstDetl.do) & 발매중게임 (gameSlip.do) DOM",
   "labels": {
     "handicap": "마핸/플핸 (홈 기준 '-' 핸디캡 팀이 기준점을 넘기면 마핸, '+' 핸디캡 팀이 지켜내면 플핸)",
@@ -4937,6 +4937,56 @@
       "league": "KBL",
       "home": "창원LG",
       "away": "서울SK",
+      "status": "종료",
+      "home_score": 85,
+      "away_score": 61,
+      "score": "85:61",
+      "margin": 24,
+      "total_points": 146,
+      "win_lose": {
+        "match_no": 7872,
+        "home_odds": 1.72,
+        "away_odds": 1.76,
+        "winner": "HOME",
+        "favorite": "HOME",
+        "hit_odds": 1.57,
+        "hit_type": "정배"
+      },
+      "handicap": {
+        "match_no": 7874,
+        "standard": -2.5,
+        "home_odds": 1.84,
+        "away_odds": 1.65,
+        "home_cover": true,
+        "result": "마핸",
+        "hit_odds": 1.77
+      },
+      "under_over": {
+        "match_no": 7875,
+        "standard": 161.5,
+        "over_odds": 1.74,
+        "under_odds": 1.74,
+        "total": 146,
+        "result": "UNDER",
+        "hit_odds": 1.74
+      },
+      "w5": {
+        "match_no": 7873,
+        "win_odds": 2.5,
+        "draw5_odds": 2.7,
+        "lose_odds": 2.55,
+        "result": "승"
+      }
+    },
+    {
+      "id": "M7944",
+      "seq": 7944,
+      "date": "2026-12-08 19:00",
+      "round": "프로토 승부식 145회차",
+      "round_ts": 260145,
+      "league": "KBL",
+      "home": "안양정관",
+      "away": "울산모비",
       "status": "예정",
       "home_score": null,
       "away_score": null,
@@ -4944,37 +4994,37 @@
       "margin": null,
       "total_points": null,
       "win_lose": {
-        "match_no": 7872,
-        "home_odds": 1.72,
-        "away_odds": 1.76,
+        "match_no": 7944,
+        "home_odds": 1.06,
+        "away_odds": 4.85,
         "winner": null,
         "favorite": "HOME",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": 7874,
-        "standard": -1.5,
-        "home_odds": 1.84,
-        "away_odds": 1.65,
+        "match_no": 7946,
+        "standard": -10.5,
+        "home_odds": 1.73,
+        "away_odds": 1.75,
         "home_cover": null,
         "result": null,
         "hit_odds": null
       },
       "under_over": {
-        "match_no": 7875,
-        "standard": 163.5,
-        "over_odds": 1.74,
-        "under_odds": 1.74,
+        "match_no": 7947,
+        "standard": 164.5,
+        "over_odds": 1.75,
+        "under_odds": 1.73,
         "total": null,
         "result": null,
         "hit_odds": null
       },
       "w5": {
-        "match_no": 7873,
-        "win_odds": 2.5,
-        "draw5_odds": 2.7,
-        "lose_odds": 2.55,
+        "match_no": 7945,
+        "win_odds": 1.27,
+        "draw5_odds": 3.65,
+        "lose_odds": 9.9,
         "result": null
       }
     }
@@ -6664,45 +6714,45 @@
       "league": "WKBL",
       "home": "KB스타즈",
       "away": "우리은행",
-      "status": "예정",
-      "home_score": null,
-      "away_score": null,
-      "score": "-",
-      "margin": null,
-      "total_points": null,
+      "status": "종료",
+      "home_score": 77,
+      "away_score": 62,
+      "score": "77:62",
+      "margin": 15,
+      "total_points": 139,
       "win_lose": {
         "match_no": 7877,
         "home_odds": 1.37,
         "away_odds": 2.38,
-        "winner": null,
+        "winner": "HOME",
         "favorite": "HOME",
-        "hit_odds": null,
-        "hit_type": null
+        "hit_odds": 1.45,
+        "hit_type": "정배"
       },
       "handicap": {
         "match_no": 7879,
-        "standard": -4.5,
+        "standard": -3.5,
         "home_odds": 1.8,
         "away_odds": 1.68,
-        "home_cover": null,
-        "result": null,
-        "hit_odds": null
+        "home_cover": true,
+        "result": "마핸",
+        "hit_odds": 1.8
       },
       "under_over": {
         "match_no": 7880,
-        "standard": 125.5,
+        "standard": 128.5,
         "over_odds": 1.74,
         "under_odds": 1.74,
-        "total": null,
-        "result": null,
-        "hit_odds": null
+        "total": 139,
+        "result": "OVER",
+        "hit_odds": 1.69
       },
       "w5": {
         "match_no": 7878,
         "win_odds": 1.96,
         "draw5_odds": 2.4,
         "lose_odds": 4.25,
-        "result": null
+        "result": "승"
       }
     }
   ]

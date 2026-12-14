@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 08:06",
+  "last_updated": "2026-12-15 08:05",
   "source": "m.betman.co.kr 프로토 승부식 적중결과 (winrstDetl.do) & 발매중게임 (gameSlip.do) DOM",
   "labels": {
     "handicap": "마핸/플핸 (홈 기준 '-' 핸디캡 팀이 기준점을 넘기면 마핸, '+' 핸디캡 팀이 지켜내면 플핸)",
@@ -5527,6 +5527,47 @@
         "lose_odds": 5.1,
         "result": null
       }
+    },
+    {
+      "id": "M20261215_KBL_9166",
+      "date": "2026-12-15 19:00",
+      "round": "프로토 승부식 148회차",
+      "league": "KBL",
+      "home": "서울SK",
+      "away": "KT소닉붐",
+      "status": "예정",
+      "score": "-",
+      "total_points": null,
+      "win_lose": {
+        "match_no": "9166",
+        "home_odds": 1.49,
+        "away_odds": 2.09,
+        "winner": null,
+        "favorite": "HOME",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "win5lose": {
+        "match_no": "9167",
+        "result": null,
+        "odds": null
+      },
+      "handicap": {
+        "match_no": "9168",
+        "standard": -2.5,
+        "home_odds": 1.69,
+        "away_odds": 1.79,
+        "result": null,
+        "winner": null
+      },
+      "under_over": {
+        "match_no": "9169",
+        "standard": 165.5,
+        "over_odds": 1.72,
+        "under_odds": 1.76,
+        "result": null
+      },
+      "seq": 9084
     }
   ],
   "womens": [

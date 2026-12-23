@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 08:05",
+  "last_updated": "2026-12-24 08:06",
   "source": "m.betman.co.kr 프로토 승부식 적중결과 (winrstDetl.do) & 발매중게임 (gameSlip.do) DOM",
   "labels": {
     "handicap": "마핸/플핸 (홈 기준 '-' 핸디캡 팀이 기준점을 넘기면 마핸, '+' 핸디캡 팀이 지켜내면 플핸)",
@@ -6137,6 +6137,56 @@
       "league": "KBL",
       "home": "고양소노",
       "away": "한국가스",
+      "status": "종료",
+      "home_score": 105,
+      "away_score": 99,
+      "score": "105:99",
+      "margin": 6,
+      "total_points": 204,
+      "win_lose": {
+        "match_no": 35,
+        "home_odds": 2.33,
+        "away_odds": 1.44,
+        "winner": "HOME",
+        "favorite": "AWAY",
+        "hit_odds": 2.23,
+        "hit_type": "역배"
+      },
+      "handicap": {
+        "match_no": 37,
+        "standard": 3.5,
+        "home_odds": 1.83,
+        "away_odds": 1.73,
+        "home_cover": true,
+        "result": "플핸",
+        "hit_odds": 1.83
+      },
+      "under_over": {
+        "match_no": 38,
+        "standard": 164.5,
+        "over_odds": 1.78,
+        "under_odds": 1.78,
+        "total": 204,
+        "result": "OVER",
+        "hit_odds": 1.83
+      },
+      "w5": {
+        "match_no": 36,
+        "win_odds": 3.75,
+        "draw5_odds": 2.75,
+        "lose_odds": 1.98,
+        "result": "승"
+      }
+    },
+    {
+      "id": "M0125",
+      "seq": 10125,
+      "date": "2026-12-24 19:00",
+      "round": "프로토 승부식 152회차",
+      "round_ts": 260152,
+      "league": "KBL",
+      "home": "부산KCC",
+      "away": "원주DB",
       "status": "예정",
       "home_score": null,
       "away_score": null,
@@ -6144,37 +6194,87 @@
       "margin": null,
       "total_points": null,
       "win_lose": {
-        "match_no": 35,
-        "home_odds": 2.33,
-        "away_odds": 1.44,
+        "match_no": 125,
+        "home_odds": 1.65,
+        "away_odds": 1.93,
         "winner": null,
-        "favorite": "AWAY",
+        "favorite": "HOME",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": 37,
-        "standard": 3.5,
-        "home_odds": 1.83,
-        "away_odds": 1.73,
+        "match_no": 127,
+        "standard": -1.5,
+        "home_odds": 1.76,
+        "away_odds": 1.8,
         "home_cover": null,
         "result": null,
         "hit_odds": null
       },
       "under_over": {
-        "match_no": 38,
-        "standard": 164.5,
-        "over_odds": 1.78,
-        "under_odds": 1.78,
+        "match_no": 128,
+        "standard": 174.5,
+        "over_odds": 1.79,
+        "under_odds": 1.77,
         "total": null,
         "result": null,
         "hit_odds": null
       },
       "w5": {
-        "match_no": 36,
-        "win_odds": 3.75,
-        "draw5_odds": 2.75,
-        "lose_odds": 1.98,
+        "match_no": 126,
+        "win_odds": 2.3,
+        "draw5_odds": 2.9,
+        "lose_odds": 2.8,
+        "result": null
+      }
+    },
+    {
+      "id": "M0130",
+      "seq": 10130,
+      "date": "2026-12-24 19:00",
+      "round": "프로토 승부식 152회차",
+      "round_ts": 260152,
+      "league": "KBL",
+      "home": "KT소닉붐",
+      "away": "안양정관",
+      "status": "예정",
+      "home_score": null,
+      "away_score": null,
+      "score": "-",
+      "margin": null,
+      "total_points": null,
+      "win_lose": {
+        "match_no": 130,
+        "home_odds": 1.64,
+        "away_odds": 1.95,
+        "winner": null,
+        "favorite": "HOME",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": 132,
+        "standard": -1.5,
+        "home_odds": 1.74,
+        "away_odds": 1.82,
+        "home_cover": null,
+        "result": null,
+        "hit_odds": null
+      },
+      "under_over": {
+        "match_no": 133,
+        "standard": 165.5,
+        "over_odds": 1.79,
+        "under_odds": 1.77,
+        "total": null,
+        "result": null,
+        "hit_odds": null
+      },
+      "w5": {
+        "match_no": 131,
+        "win_odds": 2.27,
+        "draw5_odds": 2.9,
+        "lose_odds": 2.85,
         "result": null
       }
     }
@@ -8514,45 +8614,45 @@
       "league": "WKBL",
       "home": "KB스타즈",
       "away": "BNK썸",
-      "status": "예정",
-      "home_score": null,
-      "away_score": null,
-      "score": "-",
-      "margin": null,
-      "total_points": null,
+      "status": "종료",
+      "home_score": 73,
+      "away_score": 62,
+      "score": "73:62",
+      "margin": 11,
+      "total_points": 135,
       "win_lose": {
         "match_no": 40,
         "home_odds": 1.25,
         "away_odds": 3.09,
-        "winner": null,
+        "winner": "HOME",
         "favorite": "HOME",
-        "hit_odds": null,
-        "hit_type": null
+        "hit_odds": 1.25,
+        "hit_type": "정배"
       },
       "handicap": {
         "match_no": 42,
         "standard": -6.5,
         "home_odds": 1.79,
         "away_odds": 1.77,
-        "home_cover": null,
-        "result": null,
-        "hit_odds": null
+        "home_cover": true,
+        "result": "마핸",
+        "hit_odds": 1.79
       },
       "under_over": {
         "match_no": 43,
         "standard": 135.5,
         "over_odds": 1.76,
         "under_odds": 1.8,
-        "total": null,
-        "result": null,
-        "hit_odds": null
+        "total": 135,
+        "result": "UNDER",
+        "hit_odds": 1.8
       },
       "w5": {
         "match_no": 41,
         "win_odds": 1.64,
         "draw5_odds": 2.8,
         "lose_odds": 5.9,
-        "result": null
+        "result": "승"
       }
     }
   ]

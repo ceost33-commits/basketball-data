@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 08:06",
+  "last_updated": "2026-12-30 08:05",
   "source": "m.betman.co.kr 프로토 승부식 적중결과 (winrstDetl.do) & 발매중게임 (gameSlip.do) DOM",
   "labels": {
     "handicap": "마핸/플핸 (홈 기준 '-' 핸디캡 팀이 기준점을 넘기면 마핸, '+' 핸디캡 팀이 지켜내면 플핸)",
@@ -6737,6 +6737,56 @@
       "league": "KBL",
       "home": "안양정관",
       "away": "창원LG",
+      "status": "종료",
+      "home_score": 76,
+      "away_score": 74,
+      "score": "76:74",
+      "margin": 2,
+      "total_points": 150,
+      "win_lose": {
+        "match_no": 490,
+        "home_odds": 1.62,
+        "away_odds": 1.98,
+        "winner": "HOME",
+        "favorite": "HOME",
+        "hit_odds": 1.62,
+        "hit_type": "정배"
+      },
+      "handicap": {
+        "match_no": 492,
+        "standard": -2.5,
+        "home_odds": 1.82,
+        "away_odds": 1.74,
+        "home_cover": false,
+        "result": "플핸",
+        "hit_odds": 1.74
+      },
+      "under_over": {
+        "match_no": 493,
+        "standard": 158.5,
+        "over_odds": 1.77,
+        "under_odds": 1.79,
+        "total": 150,
+        "result": "UNDER",
+        "hit_odds": 1.79
+      },
+      "w5": {
+        "match_no": 491,
+        "win_odds": 2.24,
+        "draw5_odds": 2.9,
+        "lose_odds": 2.9,
+        "result": "5"
+      }
+    },
+    {
+      "id": "M0612",
+      "seq": 10612,
+      "date": "2026-12-30 19:00",
+      "round": "프로토 승부식 155회차",
+      "round_ts": 260155,
+      "league": "KBL",
+      "home": "울산모비",
+      "away": "한국가스",
       "status": "예정",
       "home_score": null,
       "away_score": null,
@@ -6744,37 +6794,37 @@
       "margin": null,
       "total_points": null,
       "win_lose": {
-        "match_no": 490,
-        "home_odds": 1.62,
-        "away_odds": 1.98,
+        "match_no": 612,
+        "home_odds": 2.28,
+        "away_odds": 1.46,
         "winner": null,
-        "favorite": "HOME",
+        "favorite": "AWAY",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": 492,
-        "standard": -2.5,
-        "home_odds": 1.82,
-        "away_odds": 1.74,
+        "match_no": 614,
+        "standard": 3.5,
+        "home_odds": 1.8,
+        "away_odds": 1.76,
         "home_cover": null,
         "result": null,
         "hit_odds": null
       },
       "under_over": {
-        "match_no": 493,
-        "standard": 158.5,
-        "over_odds": 1.77,
-        "under_odds": 1.79,
+        "match_no": 615,
+        "standard": 165.5,
+        "over_odds": 1.79,
+        "under_odds": 1.77,
         "total": null,
         "result": null,
         "hit_odds": null
       },
       "w5": {
-        "match_no": 491,
-        "win_odds": 2.24,
-        "draw5_odds": 2.9,
-        "lose_odds": 2.9,
+        "match_no": 613,
+        "win_odds": 3.65,
+        "draw5_odds": 2.75,
+        "lose_odds": 2.01,
         "result": null
       }
     }
@@ -9403,6 +9453,56 @@
         "draw5_odds": 2.57,
         "lose_odds": 2.7,
         "result": "승"
+      }
+    },
+    {
+      "id": "W0617",
+      "seq": 10617,
+      "date": "2026-12-30 19:00",
+      "round": "프로토 승부식 155회차",
+      "round_ts": 260155,
+      "league": "WKBL",
+      "home": "BNK썸",
+      "away": "신한은행",
+      "status": "예정",
+      "home_score": null,
+      "away_score": null,
+      "score": "-",
+      "margin": null,
+      "total_points": null,
+      "win_lose": {
+        "match_no": 617,
+        "home_odds": 1.79,
+        "away_odds": 1.77,
+        "winner": null,
+        "favorite": "AWAY",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": 619,
+        "standard": 1.5,
+        "home_odds": 1.67,
+        "away_odds": 1.91,
+        "home_cover": null,
+        "result": null,
+        "hit_odds": null
+      },
+      "under_over": {
+        "match_no": 620,
+        "standard": 135.5,
+        "over_odds": 1.77,
+        "under_odds": 1.79,
+        "total": null,
+        "result": null,
+        "hit_odds": null
+      },
+      "w5": {
+        "match_no": 618,
+        "win_odds": 2.7,
+        "draw5_odds": 2.57,
+        "lose_odds": 2.65,
+        "result": null
       }
     }
   ]

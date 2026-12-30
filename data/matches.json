@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 08:05",
+  "last_updated": "2026-12-31 08:05",
   "source": "m.betman.co.kr 프로토 승부식 적중결과 (winrstDetl.do) & 발매중게임 (gameSlip.do) DOM",
   "labels": {
     "handicap": "마핸/플핸 (홈 기준 '-' 핸디캡 팀이 기준점을 넘기면 마핸, '+' 핸디캡 팀이 지켜내면 플핸)",
@@ -6787,6 +6787,56 @@
       "league": "KBL",
       "home": "울산모비",
       "away": "한국가스",
+      "status": "종료",
+      "home_score": 81,
+      "away_score": 89,
+      "score": "81:89",
+      "margin": -8,
+      "total_points": 170,
+      "win_lose": {
+        "match_no": 612,
+        "home_odds": 2.28,
+        "away_odds": 1.46,
+        "winner": "AWAY",
+        "favorite": "AWAY",
+        "hit_odds": 1.6,
+        "hit_type": "정배"
+      },
+      "handicap": {
+        "match_no": 614,
+        "standard": 2.5,
+        "home_odds": 1.8,
+        "away_odds": 1.76,
+        "home_cover": false,
+        "result": "마핸",
+        "hit_odds": 1.81
+      },
+      "under_over": {
+        "match_no": 615,
+        "standard": 165.5,
+        "over_odds": 1.79,
+        "under_odds": 1.77,
+        "total": 170,
+        "result": "OVER",
+        "hit_odds": 1.79
+      },
+      "w5": {
+        "match_no": 613,
+        "win_odds": 3.65,
+        "draw5_odds": 2.75,
+        "lose_odds": 2.01,
+        "result": "패"
+      }
+    },
+    {
+      "id": "M0697",
+      "seq": 10697,
+      "date": "2026-12-31 19:00",
+      "round": "프로토 승부식 155회차",
+      "round_ts": 260155,
+      "league": "KBL",
+      "home": "KT소닉붐",
+      "away": "고양소노",
       "status": "예정",
       "home_score": null,
       "away_score": null,
@@ -6794,37 +6844,37 @@
       "margin": null,
       "total_points": null,
       "win_lose": {
-        "match_no": 612,
-        "home_odds": 2.28,
-        "away_odds": 1.46,
+        "match_no": 697,
+        "home_odds": 1.65,
+        "away_odds": 1.93,
         "winner": null,
-        "favorite": "AWAY",
+        "favorite": "HOME",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": 614,
-        "standard": 3.5,
-        "home_odds": 1.8,
-        "away_odds": 1.76,
+        "match_no": 699,
+        "standard": -1.5,
+        "home_odds": 1.75,
+        "away_odds": 1.81,
         "home_cover": null,
         "result": null,
         "hit_odds": null
       },
       "under_over": {
-        "match_no": 615,
-        "standard": 165.5,
-        "over_odds": 1.79,
-        "under_odds": 1.77,
+        "match_no": 700,
+        "standard": 171.5,
+        "over_odds": 1.77,
+        "under_odds": 1.79,
         "total": null,
         "result": null,
         "hit_odds": null
       },
       "w5": {
-        "match_no": 613,
-        "win_odds": 3.65,
-        "draw5_odds": 2.75,
-        "lose_odds": 2.01,
+        "match_no": 698,
+        "win_odds": 2.3,
+        "draw5_odds": 2.9,
+        "lose_odds": 2.8,
         "result": null
       }
     }
@@ -9464,45 +9514,45 @@
       "league": "WKBL",
       "home": "BNK썸",
       "away": "신한은행",
-      "status": "예정",
-      "home_score": null,
-      "away_score": null,
-      "score": "-",
-      "margin": null,
-      "total_points": null,
+      "status": "종료",
+      "home_score": 78,
+      "away_score": 57,
+      "score": "78:57",
+      "margin": 21,
+      "total_points": 135,
       "win_lose": {
         "match_no": 617,
         "home_odds": 1.79,
         "away_odds": 1.77,
-        "winner": null,
+        "winner": "HOME",
         "favorite": "AWAY",
-        "hit_odds": null,
-        "hit_type": null
+        "hit_odds": 1.61,
+        "hit_type": "역배"
       },
       "handicap": {
         "match_no": 619,
-        "standard": 1.5,
+        "standard": -1.5,
         "home_odds": 1.67,
         "away_odds": 1.91,
-        "home_cover": null,
-        "result": null,
-        "hit_odds": null
+        "home_cover": true,
+        "result": "마핸",
+        "hit_odds": 1.72
       },
       "under_over": {
         "match_no": 620,
         "standard": 135.5,
         "over_odds": 1.77,
         "under_odds": 1.79,
-        "total": null,
-        "result": null,
-        "hit_odds": null
+        "total": 135,
+        "result": "UNDER",
+        "hit_odds": 1.74
       },
       "w5": {
         "match_no": 618,
         "win_odds": 2.7,
         "draw5_odds": 2.57,
         "lose_odds": 2.65,
-        "result": null
+        "result": "승"
       }
     }
   ]

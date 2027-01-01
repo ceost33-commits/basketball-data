@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 08:06",
+  "last_updated": "2027-01-02 08:05",
   "source": "m.betman.co.kr 프로토 승부식 적중결과 (winrstDetl.do) & 발매중게임 (gameSlip.do) DOM",
   "labels": {
     "handicap": "마핸/플핸 (홈 기준 '-' 핸디캡 팀이 기준점을 넘기면 마핸, '+' 핸디캡 팀이 지켜내면 플핸)",
@@ -6887,45 +6887,45 @@
       "league": "KBL",
       "home": "원주DB",
       "away": "창원LG",
-      "status": "예정",
-      "home_score": null,
-      "away_score": null,
-      "score": "-",
-      "margin": null,
-      "total_points": null,
+      "status": "종료",
+      "home_score": 93,
+      "away_score": 89,
+      "score": "93:89",
+      "margin": 4,
+      "total_points": 182,
       "win_lose": {
         "match_no": 759,
         "home_odds": 1.98,
         "away_odds": 1.62,
-        "winner": null,
+        "winner": "HOME",
         "favorite": "AWAY",
-        "hit_odds": null,
-        "hit_type": null
+        "hit_odds": 1.93,
+        "hit_type": "역배"
       },
       "handicap": {
         "match_no": 761,
         "standard": 2.5,
         "home_odds": 1.74,
         "away_odds": 1.82,
-        "home_cover": null,
-        "result": null,
-        "hit_odds": null
+        "home_cover": true,
+        "result": "플핸",
+        "hit_odds": 1.74
       },
       "under_over": {
         "match_no": 762,
         "standard": 164.5,
         "over_odds": 1.75,
         "under_odds": 1.81,
-        "total": null,
-        "result": null,
-        "hit_odds": null
+        "total": 182,
+        "result": "OVER",
+        "hit_odds": 1.75
       },
       "w5": {
         "match_no": 760,
         "win_odds": 2.9,
         "draw5_odds": 2.9,
         "lose_odds": 2.24,
-        "result": null
+        "result": "5"
       }
     },
     {
@@ -6937,6 +6937,56 @@
       "league": "KBL",
       "home": "울산모비",
       "away": "서울SK",
+      "status": "종료",
+      "home_score": 98,
+      "away_score": 73,
+      "score": "98:73",
+      "margin": 25,
+      "total_points": 171,
+      "win_lose": {
+        "match_no": 777,
+        "home_odds": 1.84,
+        "away_odds": 1.72,
+        "winner": "HOME",
+        "favorite": "AWAY",
+        "hit_odds": 1.91,
+        "hit_type": "역배"
+      },
+      "handicap": {
+        "match_no": 779,
+        "standard": 1.5,
+        "home_odds": 1.73,
+        "away_odds": 1.83,
+        "home_cover": true,
+        "result": "플핸",
+        "hit_odds": 1.78
+      },
+      "under_over": {
+        "match_no": 780,
+        "standard": 165.5,
+        "over_odds": 1.75,
+        "under_odds": 1.81,
+        "total": 171,
+        "result": "OVER",
+        "hit_odds": 1.8
+      },
+      "w5": {
+        "match_no": 778,
+        "win_odds": 2.7,
+        "draw5_odds": 2.8,
+        "lose_odds": 2.45,
+        "result": "승"
+      }
+    },
+    {
+      "id": "M0869",
+      "seq": 10869,
+      "date": "2027-01-02 14:00",
+      "round": "프로토 승부식 2회차",
+      "round_ts": 270002,
+      "league": "KBL",
+      "home": "고양소노",
+      "away": "부산KCC",
       "status": "예정",
       "home_score": null,
       "away_score": null,
@@ -6944,37 +6994,87 @@
       "margin": null,
       "total_points": null,
       "win_lose": {
-        "match_no": 777,
-        "home_odds": 1.84,
-        "away_odds": 1.72,
+        "match_no": 869,
+        "home_odds": 1.29,
+        "away_odds": 2.87,
         "winner": null,
-        "favorite": "AWAY",
+        "favorite": "HOME",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": 779,
-        "standard": 1.5,
-        "home_odds": 1.73,
-        "away_odds": 1.83,
+        "match_no": 871,
+        "standard": -6.5,
+        "home_odds": 1.84,
+        "away_odds": 1.72,
         "home_cover": null,
         "result": null,
         "hit_odds": null
       },
       "under_over": {
-        "match_no": 780,
-        "standard": 165.5,
-        "over_odds": 1.75,
-        "under_odds": 1.81,
+        "match_no": 872,
+        "standard": 173.5,
+        "over_odds": 1.8,
+        "under_odds": 1.76,
         "total": null,
         "result": null,
         "hit_odds": null
       },
       "w5": {
-        "match_no": 778,
-        "win_odds": 2.7,
-        "draw5_odds": 2.8,
-        "lose_odds": 2.45,
+        "match_no": 870,
+        "win_odds": 1.7,
+        "draw5_odds": 2.85,
+        "lose_odds": 5.1,
+        "result": null
+      }
+    },
+    {
+      "id": "M0874",
+      "seq": 10874,
+      "date": "2027-01-02 14:00",
+      "round": "프로토 승부식 2회차",
+      "round_ts": 270002,
+      "league": "KBL",
+      "home": "한국가스",
+      "away": "KT소닉붐",
+      "status": "예정",
+      "home_score": null,
+      "away_score": null,
+      "score": "-",
+      "margin": null,
+      "total_points": null,
+      "win_lose": {
+        "match_no": 874,
+        "home_odds": 1.52,
+        "away_odds": 2.15,
+        "winner": null,
+        "favorite": "HOME",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": 876,
+        "standard": -3.5,
+        "home_odds": 1.83,
+        "away_odds": 1.73,
+        "home_cover": null,
+        "result": null,
+        "hit_odds": null
+      },
+      "under_over": {
+        "match_no": 877,
+        "standard": 170.5,
+        "over_odds": 1.79,
+        "under_odds": 1.77,
+        "total": null,
+        "result": null,
+        "hit_odds": null
+      },
+      "w5": {
+        "match_no": 875,
+        "win_odds": 2.12,
+        "draw5_odds": 2.7,
+        "lose_odds": 3.4,
         "result": null
       }
     }
@@ -9664,6 +9764,56 @@
       "league": "WKBL",
       "home": "우리은행",
       "away": "KB스타즈",
+      "status": "종료",
+      "home_score": 72,
+      "away_score": 60,
+      "score": "72:60",
+      "margin": 12,
+      "total_points": 132,
+      "win_lose": {
+        "match_no": 768,
+        "home_odds": 1.76,
+        "away_odds": 1.8,
+        "winner": "HOME",
+        "favorite": "HOME",
+        "hit_odds": 1.28,
+        "hit_type": "정배"
+      },
+      "handicap": {
+        "match_no": 770,
+        "standard": -5.5,
+        "home_odds": 1.91,
+        "away_odds": 1.67,
+        "home_cover": true,
+        "result": "마핸",
+        "hit_odds": 1.78
+      },
+      "under_over": {
+        "match_no": 771,
+        "standard": 133.5,
+        "over_odds": 1.76,
+        "under_odds": 1.8,
+        "total": 132,
+        "result": "UNDER",
+        "hit_odds": 1.8
+      },
+      "w5": {
+        "match_no": 769,
+        "win_odds": 2.65,
+        "draw5_odds": 2.57,
+        "lose_odds": 2.7,
+        "result": "승"
+      }
+    },
+    {
+      "id": "W0879",
+      "seq": 10879,
+      "date": "2027-01-02 14:00",
+      "round": "프로토 승부식 2회차",
+      "round_ts": 270002,
+      "league": "WKBL",
+      "home": "삼성생명",
+      "away": "BNK썸",
       "status": "예정",
       "home_score": null,
       "away_score": null,
@@ -9671,37 +9821,87 @@
       "margin": null,
       "total_points": null,
       "win_lose": {
-        "match_no": 768,
+        "match_no": 879,
+        "home_odds": 2.05,
+        "away_odds": 1.57,
+        "winner": null,
+        "favorite": "AWAY",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": 881,
+        "standard": 2.5,
         "home_odds": 1.76,
         "away_odds": 1.8,
+        "home_cover": null,
+        "result": null,
+        "hit_odds": null
+      },
+      "under_over": {
+        "match_no": 882,
+        "standard": 136.5,
+        "over_odds": 1.8,
+        "under_odds": 1.76,
+        "total": null,
+        "result": null,
+        "hit_odds": null
+      },
+      "w5": {
+        "match_no": 880,
+        "win_odds": 3.25,
+        "draw5_odds": 2.6,
+        "lose_odds": 2.25,
+        "result": null
+      }
+    },
+    {
+      "id": "W0888",
+      "seq": 10888,
+      "date": "2027-01-02 16:00",
+      "round": "프로토 승부식 2회차",
+      "round_ts": 270002,
+      "league": "WKBL",
+      "home": "신한은행",
+      "away": "하나은행",
+      "status": "예정",
+      "home_score": null,
+      "away_score": null,
+      "score": "-",
+      "margin": null,
+      "total_points": null,
+      "win_lose": {
+        "match_no": 888,
+        "home_odds": 1.47,
+        "away_odds": 2.26,
         "winner": null,
         "favorite": "HOME",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": 770,
-        "standard": -1.5,
-        "home_odds": 1.91,
-        "away_odds": 1.67,
+        "match_no": 890,
+        "standard": -3.5,
+        "home_odds": 1.82,
+        "away_odds": 1.74,
         "home_cover": null,
         "result": null,
         "hit_odds": null
       },
       "under_over": {
-        "match_no": 771,
-        "standard": 131.5,
-        "over_odds": 1.76,
-        "under_odds": 1.8,
+        "match_no": 891,
+        "standard": 136.5,
+        "over_odds": 1.81,
+        "under_odds": 1.75,
         "total": null,
         "result": null,
         "hit_odds": null
       },
       "w5": {
-        "match_no": 769,
-        "win_odds": 2.65,
-        "draw5_odds": 2.57,
-        "lose_odds": 2.7,
+        "match_no": 889,
+        "win_odds": 2.14,
+        "draw5_odds": 2.4,
+        "lose_odds": 3.95,
         "result": null
       }
     }
